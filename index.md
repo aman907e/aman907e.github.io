@@ -9,7 +9,13 @@ author_profile: true
 ## Case Studies
 
 ### Citi — Event Master Central (EMC)
-Senior IT Business Analyst supporting data validation, governance, and analytics workflows.
+### Citi — Event Master Central (EMC)
+**Role:** Senior IT Business Analyst
+
+-Core contribution to enterprise event-data platform, focused on data validation, governance, and analytics workflows across the Corporate Actions Reference data team.
+- Partnered with Tech and end-user Apps teams to define requirements for the Bloomberg CAX pipeline, translating business needs into source-to-target mapping specifications
+- Supported data governance initiatives ensuring canonical data model alignment across systems and domains
+- Used SQL and Citi Stylus (enterprise LLM) to accelerate analysis and reduce iteration time on deliverables
 
 ### USAA — ARC Project
 System Analyst role focused on data sourcing, cleaning, and stakeholder-facing analysis.
