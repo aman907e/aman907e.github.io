@@ -1,0 +1,15 @@
+theme: minimal-mistakes-jekyll
+title: "Amandeep Singh"
+description: "Senior Business & Data Analyst | 15+ years in QA, Test Automation, and Data Analysis"
+url: "https://aman907e.github.io"
+baseurl: ""
+minimal_mistakes_skin: "dark"
+author:
+  name: "Amandeep Singh"
+  bio: "Senior Business & Data Analyst"
+  location: "USA"
+
+remote_theme: mmistakes/minimal-mistakes
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
