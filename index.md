@@ -9,7 +9,6 @@ author_profile: true
 ## Case Studies
 
 ### Citi — Event Master Central (EMC)
-### Citi — Event Master Central (EMC)
 **Role:** Senior IT Business Analyst
 
 -Core contribution to enterprise event-data platform, focused on data validation, governance, and analytics workflows across the Corporate Actions Reference data team.
