@@ -10,11 +10,12 @@ author:
   name: "Amandeep Singh"
   bio: "Senior Business & Data Analyst — 15+ years in QA/Test Automation, transitioned into Data & Business Analysis"
   location: "USA"
-include:
-  - _pages
+
 plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-include-cache
 
 markdown: kramdown
+include:
+  - _pages
