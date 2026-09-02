@@ -6,8 +6,9 @@ author_profile: true
 
 15+ years in Technology with achievements and engagements in Business and Data Analytics fields and background in Data Quality, Software Quality Assurance through Test Automation.
 
-## Case Studies
+## [Personal Projects →](/skills-in-action/) 
 
+## Case Studies/Professional Engagements
 # Enterprise Corporate Actions Data Platform — Financial Services
 Role: Senior IT Business Analyst
 
